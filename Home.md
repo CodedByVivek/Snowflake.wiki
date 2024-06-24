@@ -1,4 +1,4 @@
-**Virtual Warehouse**
+# Virtual Warehouse
 ----------------------------------------------------------------------------
 1. Why is a warehouse required?
 1. What are types of a warehouse?
@@ -13,5 +13,6 @@
 1. Is a warehouse automatically attached to a session when it is execute?
 1. Explain default warehouse for a user and other connectors.
 
-
+# Database, Tables and Views
+----------------------------------------------------------------------------
 
