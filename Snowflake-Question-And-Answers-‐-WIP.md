@@ -12,6 +12,9 @@
 1. What is the default size of a warehouse created using "CREATE WAREHOUSE"
 1. Is a warehouse automatically attached to a session when it is execute?
 1. Explain default warehouse for a user and other connectors.
+1. Explain auto-suspend and auto-resume behavior for a multi-cluster warehouse.
+1. Explain how the default warehouse is selected for a query to run. Explain the precedence hierarchy.
+
 
 # Database, Tables and Views
 ----------------------------------------------------------------------------
